@@ -1,12 +1,5 @@
 # GitHub User Activity Fetcher
 
-
-Simple CLI to fetch and display recent public events for a GitHub user.
-
-Installation
-
-# GitHub User Activity Fetcher
-
 [![Python tests](https://github.com/Big-Ole-Tahitis/github-activity-fetcher/actions/workflows/python-tests.yml/badge.svg)](https://github.com/Big-Ole-Tahitis/github-activity-fetcher/actions)
 
 Simple CLI to fetch and display recent public events for a GitHub user.
@@ -30,6 +23,11 @@ You may set a personal access token in the `GITHUB_TOKEN` environment variable t
 
 Put the API link in `GITHUB_API_BASE` constant (top of `app.py`).
 
-Project URL
+Project URL (GitHub repository)
 
 https://github.com/Big-Ole-Tahitis/github-activity-fetcher
+
+Project URL (roadmap)
+
+https://roadmap.sh/projects/github-user-activity
+Project URL
